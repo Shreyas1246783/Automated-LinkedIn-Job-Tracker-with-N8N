@@ -1,0 +1,39 @@
+🚀 Automated LinkedIn Job Tracker with AI
+
+
+📌 Project Overview
+#Automated LinkedIn Job Tracker with AI is a smart automation system that fetches LinkedIn job postings, extracts important job details, analyzes required skills, and generates personalized cover letters using Google Gemini AI.
+#The project uses n8n automation workflows, RSS feeds, AI language models, and Google Sheets integration to fully automate job tracking and application preparation.
+
+🎯 Features
+✅ Automatically fetches LinkedIn job postings via RSS feed
+✅ Extracts job title, description, skills, and company details
+✅ Uses Google Gemini AI to analyze job requirements
+✅ Generates personalized AI-written cover letters
+✅ Stores all job data and cover letters in Google Sheets
+✅ Runs automatically on a scheduled trigger
+✅ Structured AI output using LangChain Output Parser
+
+🛠 Tech Stack
+🔹 Automation
+    *n8n Workflow Automation
+🔹 AI & NLP
+    *Google Gemini (PaLM API)
+    *LangChain Structured Output Parser
+🔹 Data & Integration
+    *RSS Feed
+    *Google Sheets API
+    *JSON Workflow
+🔹 Tools
+    *Node.js
+    *VS Code
+    *Google Cloud Console
+    *Google Ai Studio
+
+📂 Workflow Architecture
+    *Schedule Trigger runs d\\aily
+    *LinkedIn RSS Feed fetches job postings
+    *AI extracts skills and job details
+    *Google Gemini generates personalized cover letter
+    *Data is saved into Google Sheets
+
